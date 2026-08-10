@@ -1,0 +1,11 @@
+{
+    "name": "mnc/moodle-collectives-sync",
+    "description": "Dev-only tooling. The app itself has NO runtime dependencies.",
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": { "OCA\\MoodleCollectivesSync\\": "lib/" }
+    },
+    "config": { "sort-packages": true }
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>moodle_collectives_sync</id>
+    <name>Moodle Collectives Sync</name>
+    <summary>Provisions Teams and Collectives from Moodle courses</summary>
+    <description><![CDATA[
+Companion app for the Moodle activity module mod_nextcloudcollective. Receives
+signed events from Moodle, provisions Teams and Collectives, and keeps membership
+in step with course enrolment.
+    ]]></description>
+    <!-- Bump whenever lib/Migration/ gains a step OR <background-jobs> changes:
+         Nextcloud reads this file at app-upgrade time only, so a new Version…php
+         is never executed and a new <job> is never registered without a bump.
+         Both were confirmed the hard way on this branch — the job below stayed
+         absent from oc_jobs until the version moved.
+           0.2.1  Version000101, the page-keyed debounce index
+           0.2.2  the OutboxDrain job -->
+    <version>0.2.2</version>
+    <licence>agpl</licence>
+    <author>Dev</author>
+    <namespace>MoodleCollectivesSync</namespace>
+    <category>integration</category>
+    <dependencies>
+        <nextcloud min-version="32" max-version="34"/>
+    </dependencies>
+    <background-jobs>
+        <job>OCA\MoodleCollectivesSync\BackgroundJob\PruneDedupe</job>
+        <!-- Read at app-UPGRADE time, not per request: adding a job here without
+             bumping <version> above leaves it unregistered and silently never
+             run. -->
+        <job>OCA\MoodleCollectivesSync\BackgroundJob\OutboxDrain</job>
+    </background-jobs>
+    <settings>
+        <admin>OCA\MoodleCollectivesSync\Settings\AdminSettings</admin>
+        <admin-section>OCA\MoodleCollectivesSync\Settings\AdminSection</admin-section>
+    </settings>
+</info>

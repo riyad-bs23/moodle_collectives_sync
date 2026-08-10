@@ -1,0 +1,50 @@
+/*
+ * Hides Nextcloud's own chrome inside the Moodle iframe, so the editor reads as
+ * part of the course page rather than a website inside a website. Collectives'
+ * page tree and editor toolbar stay -- they are the product.
+ *
+ * Rules are scoped to `html.is-embedded` so that when a user browses Nextcloud
+ * directly at top-level (Dashboard, Files, Settings), all normal navigation,
+ * user menus, and logout options remain completely intact.
+ */
+
+/* ── 1. Global Nextcloud header chrome (framed only) ────────────────────── */
+html.is-embedded #header,
+html.is-embedded #appmenu,
+html.is-embedded #user-menu,
+html.is-embedded .header-right,
+html.is-embedded #unified-search {
+    display: none !important;
+}
+
+/* ── 2. Reclaim header space ────────────────────────────────────────────── */
+html.is-embedded #content-vue,
+html.is-embedded #content,
+html.is-embedded #app-content {
+    top: 0 !important;
+    height: 100vh !important;
+    padding-top: 0 !important;
+}
+
+/* ── 3. Hide collective switcher panel only ─────────────────────────────── */
+html.is-embedded #app-navigation-vue,
+html.is-embedded .app-navigation-vue {
+    display: none !important;
+}
+
+/* ── 4. Hide the toggle button and its wrapper ──────────────────────────── */
+html.is-embedded .app-navigation-toggle-wrapper,
+html.is-embedded .app-navigation-toggle,
+html.is-embedded button.app-navigation-toggle {
+    display: none !important;
+}
+
+/* ── 5. Remove gap left by hidden navigation ────────────────────────────── */
+html.is-embedded #app-content {
+    margin-left: 0 !important;
+}
+
+/* ── 6. No iframe scrollbars ────────────────────────────────────────────── */
+html.is-embedded body {
+    overflow: hidden;
+}

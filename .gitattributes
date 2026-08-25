@@ -1,0 +1,8 @@
+/vendor export-ignore
+/tests export-ignore
+/seeds export-ignore
+/openapi-collectives-4.4.2.json export-ignore
+/composer.json export-ignore
+/composer.lock export-ignore
+/.gitattributes export-ignore
+/.github export-ignore

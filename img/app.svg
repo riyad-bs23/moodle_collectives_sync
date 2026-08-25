@@ -1,4 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-    <circle cx="8" cy="8" r="7" fill="none" stroke="#000" stroke-width="1"/>
-    <path d="M4.5 9.5 L7 5 L9 8.5 L11.5 5.5" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Rounded Base Background -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#0082C9"/>
+
+  <!-- Combined Visual Motif: Document Sheet + Moodle Graduation Cap + Nextcloud Cloud -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main Collaborative Document Container -->
+    <path d="M 160 112 L 296 112 L 352 168 L 352 400 L 160 400 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="12"/>
+
+    <!-- Folded Page Corner -->
+    <path d="M 296 112 L 296 168 L 352 168" fill="#F98012"/>
+
+    <!-- Integrated Nextcloud Connected Nodes (Cloud Feature) inside Document -->
+    <circle cx="216" cy="336" r="24" fill="#0082C9"/>
+    <circle cx="256" cy="296" r="32" fill="#0082C9"/>
+    <circle cx="296" cy="336" r="24" fill="#0082C9"/>
+    <rect x="216" y="320" width="80" height="40" fill="#0082C9"/>
+
+    <!-- Document Text/Wiki Lines (Representing Knowledge & Collectives) -->
+    <rect x="196" y="224" width="120" height="16" rx="8" fill="#F98012"/>
+
+    <!-- Moodle Graduation Cap Motif -->
+    <!-- Cap Top (Diamond) -->
+    <polygon points="256,120 340,152 256,184 172,152" fill="#F98012"/>
+    <!-- Cap Skullcap Base -->
+    <path d="M 204 165 L 204 192 C 204 208, 308 208, 308 192 L 308 165" fill="#F98012"/>
+    <!-- Tassel -->
+    <path d="M 320 160 L 332 196" stroke="#F98012" stroke-width="10"/>
+    <circle cx="332" cy="204" r="8" fill="#F98012"/>
+  </g>
 </svg>

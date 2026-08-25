@@ -38,6 +38,11 @@ by your own self-hosted Nextcloud.
 * Nextcloud 32–34
 * Nextcloud Collectives app (compatible version)
 * Moodle instance with the companion `mod_nextcloudcollective` plugin
+
+## Links
+
+* Product Documentation: https://elearning23.com/nextcloud-collectives-sync-for-moodle/
+* Nextcloud App Store: https://apps.nextcloud.com/apps/moodle_collectives_sync
     ]]></description>
     <!-- Bump whenever lib/Migration/ gains a step OR <background-jobs> changes:
          Nextcloud reads this file at app-upgrade time only, so a new Version…php
@@ -50,6 +55,9 @@ by your own self-hosted Nextcloud.
     <licence>AGPL-3.0-or-later</licence>
     <author>Dev</author>
     <namespace>MoodleCollectivesSync</namespace>
+    <documentation>
+        <user>https://elearning23.com/nextcloud-collectives-sync-for-moodle/</user>
+    </documentation>
     <category>integration</category>
     <website>https://github.com/riyad-bs23/moodle_collectives_sync</website>
     <bugs>https://github.com/riyad-bs23/moodle_collectives_sync/issues</bugs>
